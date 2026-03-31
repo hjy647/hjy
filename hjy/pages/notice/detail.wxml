@@ -1,0 +1,27 @@
+<!-- 公告详情页 -->
+<view class="container">
+  <!-- 公告头部信息 -->
+  <view class="notice-header">
+    <image class="notice-header-image" src="{{notice.image}}" mode="aspectFill"></image>
+    <view class="notice-header-content">
+      <view class="notice-title">{{notice.title}}</view>
+      <view class="notice-info">
+        <view class="tag">{{notice.department}}</view>
+        <view class="time-text">{{notice.publishTime}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="divider"></view>
+
+  <!-- 公告内容 -->
+  <view class="notice-content">
+    {{notice.content}}
+  </view>
+
+  <!-- 底部功能区 -->
+  <view class="bottom-bar">
+    <view class="btn btn-outline" bindtap="goBack">返回列表</view>
+    <view class="btn btn-primary" bindtap="shareNotice">分享</view>
+  </view>
+</view>

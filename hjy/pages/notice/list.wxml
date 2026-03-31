@@ -1,0 +1,48 @@
+<!-- 公告列表页 -->
+<view class="container">
+  <!-- 筛选功能区 -->
+  <view class="filter-bar">
+    <view class="filter-item {{sortType === 'desc' ? 'active' : ''}}" bindtap="switchSort">
+      最新优先
+    </view>
+    <view class="filter-item {{sortType === 'asc' ? 'active' : ''}}" bindtap="switchSort">
+      最早优先
+    </view>
+  </view>
+
+  <!-- 公告列表 -->
+  <view class="notice-list" wx:if="{{noticeList.length > 0}}">
+    <view 
+      wx:for="{{noticeList}}" 
+      wx:key="id" 
+      class="card" 
+      bindtap="goToDetail" 
+      data-id="{{item.id}}"
+    >
+      <view class="card-content">
+        <image class="notice-image" src="{{item.image}}" mode="aspectFill"></image>
+        <view class="notice-info-wrapper">
+          <view class="notice-title">{{item.title}}</view>
+          <view class="notice-info">
+            <view class="tag">{{item.department}}</view>
+            <view class="time-text">{{item.publishTime}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty" wx:else>
+    <image class="empty-icon" src="../../images/empty.png"></image>
+    <text class="empty-text">暂无公告</text>
+  </view>
+
+  <!-- 加载更多 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+  <view class="loading" wx:elif="{{noMore}}">
+    <text>没有更多了</text>
+  </view>
+</view>

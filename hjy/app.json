@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/notice/list",
+    "pages/notice/detail"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#4285F4",
+    "navigationBarTitleText": "校园公告",
+    "navigationBarTextStyle": "white"
+  },
+  "sitemapLocation": "sitemap.json"
+}

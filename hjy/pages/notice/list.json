@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "校园公告",
+  "navigationBarBackgroundColor": "#4285F4",
+  "navigationBarTextStyle": "white",
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "light"
+}
